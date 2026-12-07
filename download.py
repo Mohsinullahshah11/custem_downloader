@@ -72,13 +72,16 @@ class Download:
                 audio_file = audio_stream.download(output_path=download_folder)
 
                 # Convert to MP3 using FFmpeg directly
-                # mp3_filename = os.path.splitext(audio_file)[0] + ".mp3"
-                # audio = AudioFileClip(audio_file)
-                # audio.write_audiofile(mp3_filename, codec='libmp3lame', bitrate='320k')
+                mp3_filename = os.path.splitext(audio_file)[0] + ".mp3"
+                audio = AudioFileClip(audio_file)
+                audio.write_audiofile(mp3_filename, codec='libmp3lame', bitrate='320k')
 
-                # # Remove original file after conversion
-                # os.remove(audio_file)
+                # Remove original file after conversion
+                os.remove(audio_file)
 
                 print(f"Saved as MP3: {audio_file}")
         
         # return download_folder
+
+
+# 3kgvdv3vyq6qd5ripvtswrovsbkhohlvvfdlgmsffa6zojx5ehhfl5yd
